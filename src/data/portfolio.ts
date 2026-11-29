@@ -94,9 +94,9 @@ export const QUOTES: QuoteItem[] = [
     source: 'AI Pioneer',
   },
   {
-    text: 'The rise of powerful AI will be either the best, or the worst thing, ever to happen to humanity. We do not yet know which.',
-    author: 'Stephen Hawking',
-    source: 'Theoretical Physicist',
+    text: 'Innovation distinguishes between a leader and a follower.',
+    author: 'Steve Jobs',
+    source: 'Apple Co-founder',
   },
   {
     text: 'There is nothing artificial about AI. AI is made by humans.',
