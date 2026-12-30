@@ -3,6 +3,7 @@ import { flushSync } from 'react-dom';
 import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
+import { GlobeBanner } from './components/GlobeBanner';
 import { ProjectGrid } from './components/ProjectGrid';
 import { TechStack } from './components/TechStack';
 import { GitHubActivity } from './components/GitHubActivity';
@@ -41,6 +42,7 @@ const SideIndexRail: React.FC = () => {
       }
       setActive('top');
     };
+
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
@@ -113,6 +115,7 @@ const HomePage: React.FC<PageControlsProps> = ({ theme, onToggleTheme }) => (
   <>
     <SideIndexRail />
     <Hero theme={theme} onToggleTheme={onToggleTheme} />
+    <GlobeBanner />
     <ProjectGrid />
     <TechStack />
     <JourneyTimeline />
